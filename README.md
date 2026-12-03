@@ -1,4 +1,7 @@
-# KOREA COMPANION
+<p align="center">
+  <img src="compagnion.png" width="600" alt="Korea Companion V4.3.2">
+</p>
+ KOREA COMPANION
 
 ### Community Edition – V4.3.2
 
